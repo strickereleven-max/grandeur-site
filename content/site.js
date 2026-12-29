@@ -1,0 +1,56 @@
+/**
+ * Company-wide settings and copy.
+ * Edit this file first: everything here appears across the whole site.
+ */
+export const site = {
+  name: 'Grandeur Events & Experiences',
+  shortName: 'Grandeur',
+  tagline: 'Moments, made grand.',
+  description:
+    'Weddings, corporate shows, celebrations, public events and live-streamed sport, planned and produced by one grand team.',
+
+  contact: {
+    phone: '+91 90000 00000',      // shown on the site
+    phoneLink: '+919000000000',    // used for tap-to-call (no spaces)
+    email: 'hello@grandeurevents.example',
+    whatsapp: '',                  // e.g. '919000000000' (country code, no +). Leave empty to hide the WhatsApp button.
+    address: 'Studio in New Delhi',
+    serviceArea: 'Events across India and abroad',
+  },
+
+  // Paste a Formspree / Web3Forms / Getform endpoint here to receive enquiries by email.
+  // While it is empty the form runs in preview mode and sends nothing.
+  formEndpoint: '',
+
+  // Add full profile URLs to show social icons in the footer. Empty ones are hidden.
+  social: {
+    instagram: '',
+    youtube: '',
+    facebook: '',
+    linkedin: '',
+  },
+
+  // Set to false once the contact details above are real.
+  showPlaceholderNotice: true,
+};
+
+/** The three promises shown on the home and about pages. */
+export const promises = [
+  { icon: 'people', title: 'One team', text: 'Planners, designers and our own technical crew under one roof.' },
+  { icon: 'pen', title: 'One plan', text: 'An itemised budget and timeline you approve before anything is booked.' },
+  { icon: 'chat', title: 'One point of contact', text: 'A single lead who answers your calls, from first idea to final bow.' },
+];
+
+/** How we work, shown on the home and about pages. */
+export const process = [
+  { icon: 'chat', title: 'Imagine', text: 'A free consultation to understand your guests, traditions, goals, dates and budget.' },
+  { icon: 'pen', title: 'Design', text: 'Concept, layouts, moodboards and a line-by-line budget for you to approve.' },
+  { icon: 'gear', title: 'Produce', text: 'We book, brief and manage every vendor, with weekly updates and one point of contact.' },
+  { icon: 'spark', title: 'Celebrate', text: 'Our crew runs the day from set-up to wrap so you can enjoy it with your guests.' },
+];
+
+/** Event names that scroll across the home page. */
+export const marquee = [
+  'Weddings', 'Product launches', 'Award galas', 'Destination weddings', 'Live-streamed sport',
+  'Conferences', 'Public gatherings', 'State functions', 'Concerts', 'Milestone birthdays',
+];
