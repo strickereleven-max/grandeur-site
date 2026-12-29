@@ -10,11 +10,12 @@ export const site = {
     'Weddings, corporate shows, celebrations, public events and live-streamed sport, planned and produced by one grand team.',
 
   contact: {
-    phone: '+91 90000 00000',      // shown on the site
-    phoneLink: '+919000000000',    // used for tap-to-call (no spaces)
-    email: 'hello@grandeurevents.example',
-    whatsapp: '',                  // e.g. '919000000000' (country code, no +). Leave empty to hide the WhatsApp button.
-    address: 'Studio in New Delhi',
+    phone: '+91 94538 46659',      // shown on the site
+    phoneLink: '+919453846659',    // used for tap-to-call (no spaces)
+    email: 'strickereleven@gmail.com',
+    whatsapp: '919453846659',      // country code + number, no + or spaces. Leave empty to hide the WhatsApp buttons.
+    address: 'Burlington Mall, Vidhan Sabha Marg, Lalbagh, Lucknow, Uttar Pradesh 226001',
+    city: 'Lucknow',
     serviceArea: 'Events across India and abroad',
   },
 
@@ -31,7 +32,7 @@ export const site = {
   },
 
   // Set to false once the contact details above are real.
-  showPlaceholderNotice: true,
+  showPlaceholderNotice: false,
 };
 
 /** The three promises shown on the home and about pages. */

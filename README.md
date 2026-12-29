@@ -14,6 +14,7 @@ It runs on GitHub Pages, Netlify, Cloudflare Pages or any static host.
 | Services | `services.html` | Services and packages |
 | About | `about.html` | Story, promises, process |
 | Contact | `contact.html` | Contact details, enquiry form, FAQ |
+| Privacy policy | `privacy.html` | How enquiry details are collected, used and stored |
 | Not found | `404.html` | Shown by GitHub Pages for unknown addresses |
 
 Links into the contact page can pre-fill the form: `contact.html#weddings` selects the category,

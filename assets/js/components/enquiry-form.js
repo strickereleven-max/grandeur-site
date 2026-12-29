@@ -63,7 +63,7 @@ export function mountEnquiryForm(host, { type = TYPES[0], message = '' } = {}) {
   <div aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden"><label>Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label></div>
   <p class="form-error" role="alert" hidden></p>
   <button class="btn btn-gold" type="submit">Send enquiry ${arrow}</button>
-  <p class="form-note">We reply within one working day. Your details are used only to respond to this enquiry.</p>
+  <p class="form-note">We reply within one working day. By sending, you agree that we may use these details to respond to your enquiry, as explained in our <a href="privacy.html" style="color:var(--saffron);text-decoration:underline">privacy policy</a>.</p>
 </form>
 <div class="thanks" hidden>
   <span class="ic-ring">${icon('check', { size: 26, color: '#0b2a2f', stroke: 2.4 })}</span>

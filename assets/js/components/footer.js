@@ -54,6 +54,7 @@ export function renderFooter(page) {
           <li><a href="services.html">Services</a></li>
           <li><a href="about.html">About us</a></li>
           <li><a href="contact.html">Contact</a></li>
+          <li><a href="privacy.html">Privacy policy</a></li>
         </ul>
       </div>
       <div class="footer-col">
@@ -61,7 +62,8 @@ export function renderFooter(page) {
         <ul>
           <li><a href="tel:${esc(c.phoneLink)}">${esc(c.phone)}</a></li>
           <li><a href="mailto:${esc(c.email)}">${esc(c.email)}</a></li>
-          <li>${esc(c.address)}</li>
+          ${c.whatsapp ? `<li><a href="https://wa.me/${esc(c.whatsapp)}" target="_blank" rel="noopener">WhatsApp us</a></li>` : ''}
+          <li><a href="https://www.google.com/maps/search/?api=1&amp;query=${encodeURIComponent(c.address)}" target="_blank" rel="noopener">${esc(c.address)}</a></li>
           <li>${esc(c.serviceArea)}</li>
         </ul>
       </div>
@@ -69,7 +71,7 @@ export function renderFooter(page) {
     <p class="footer-mark" aria-hidden="true">Grandeur</p>
     <div class="footer-base">
       <span>© ${new Date().getFullYear()} ${esc(site.name)}. All rights reserved.</span>
-      ${site.showPlaceholderNotice ? '<span>Contact details shown are placeholders.</span>' : ''}
+      <span><a href="privacy.html">Privacy policy</a>${site.showPlaceholderNotice ? ' · Contact details shown are placeholders.' : ''}</span>
     </div>
   </div>
 </footer>${whatsapp}`;

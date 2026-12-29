@@ -313,5 +313,18 @@ input[type="range"] { width: 100%; accent-color: var(--saffron); min-height: 30p
 .thanks .ic-ring { background: var(--saffron); border-color: var(--saffron); }
 @media (max-width: 600px) { .form-grid { grid-template-columns: 1fr; } }
 
+/* ---------- Long-form text (privacy policy) ---------- */
+.prose { max-width: 760px; }
+.prose h2 { font: 500 clamp(24px, 2.4vw, 30px)/1.2 var(--serif); margin: 52px 0 14px; }
+.prose h2:first-child { margin-top: 0; }
+.prose p, .prose li { color: var(--ink-soft); }
+.prose p + p { margin-top: 14px; }
+.prose ul { margin: 14px 0; display: grid; gap: 10px; }
+.prose li { position: relative; padding-left: 22px; }
+.prose li::before { content: ""; position: absolute; left: 0; top: .7em; width: 8px; height: 8px; transform: rotate(45deg); background: var(--saffron); }
+.prose a { color: var(--saffron); text-decoration: underline; text-underline-offset: 3px; }
+.prose strong { color: var(--ink); font-weight: 600; }
+.prose .updated { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 14px; color: var(--faint); }
+
 /* ---------- Not found / empty ---------- */
 .empty { padding: 56px 32px; border: 1px dashed var(--line-2); border-radius: 22px; text-align: center; color: var(--muted); }

@@ -18,7 +18,7 @@ export function init() {
     ['phone', 'Call us', `<a href="tel:${esc(c.phoneLink)}">${esc(c.phone)}</a>`],
     ['mail', 'Email', `<a href="mailto:${esc(c.email)}">${esc(c.email)}</a>`],
     c.whatsapp ? ['whatsapp', 'WhatsApp', `<a href="https://wa.me/${esc(c.whatsapp)}" target="_blank" rel="noopener">Chat with a planner</a>`] : null,
-    ['pin', 'Studio', `${esc(c.address)}<br><span class="muted">${esc(c.serviceArea)}</span>`],
+    ['pin', 'Office', `<a href="https://www.google.com/maps/search/?api=1&amp;query=${encodeURIComponent(c.address)}" target="_blank" rel="noopener">${esc(c.address)}</a><br><span class="muted">${esc(c.serviceArea)}</span>`],
   ].filter(Boolean);
 
   $('#contact-list').innerHTML = rows
