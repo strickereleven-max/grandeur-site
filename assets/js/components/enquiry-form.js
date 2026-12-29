@@ -1,6 +1,8 @@
 /**
- * Enquiry form. Sends to site.formEndpoint (Formspree, Web3Forms, Getform…) when it is set;
- * otherwise it runs in preview mode and sends nothing.
+ * Enquiry form. Sends to site.formEndpoint when it is set; otherwise it runs in preview mode and sends nothing.
+ * Supported endpoints:
+ *   • Google Apps Script web app (…/exec) — saves to a Google Sheet and emails you. See integrations/google-apps-script/.
+ *   • JSON form services such as Formspree.
  */
 import { site } from '../../../content/site.js';
 import { categories } from '../../../content/categories.js';
@@ -8,6 +10,29 @@ import { icon, arrow } from './icons.js';
 import { esc } from './utils.js';
 
 const TYPES = [...categories.map((c) => c.name), 'Something else'];
+
+/** Send the enquiry. Returns true when it was accepted. */
+async function sendEnquiry(endpoint, data) {
+  if (/script\.google(usercontent)?\.com/.test(endpoint)) {
+    // Google Apps Script: a simple form post (no preflight), then read its JSON reply.
+    try {
+      const res = await fetch(endpoint, { method: 'POST', body: new URLSearchParams(data) });
+      if (!res.ok) return false;
+      const reply = await res.json().catch(() => ({ ok: true }));
+      return reply.ok !== false;
+    } catch {
+      // Some browsers block reading Google's reply. Send without reading it; the script ignores exact repeats.
+      try {
+        await fetch(endpoint, { method: 'POST', body: new URLSearchParams(data), mode: 'no-cors' });
+        return true;
+      } catch {
+        return false;
+      }
+    }
+  }
+  const res = await fetch(endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data) });
+  return res.ok;
+}
 
 export function mountEnquiryForm(host, { type = TYPES[0], message = '' } = {}) {
   if (!host) return;
@@ -35,6 +60,7 @@ export function mountEnquiryForm(host, { type = TYPES[0], message = '' } = {}) {
     <input id="f-guests" name="guests" type="range" min="20" max="5000" step="10" value="300">
   </label>
   <label class="field" for="f-msg">Anything else we should know?<textarea class="input" id="f-msg" name="message" rows="4">${esc(message)}</textarea></label>
+  <div aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden"><label>Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label></div>
   <p class="form-error" role="alert" hidden></p>
   <button class="btn btn-gold" type="submit">Send enquiry ${arrow}</button>
   <p class="form-note">We reply within one working day. Your details are used only to respond to this enquiry.</p>
@@ -72,16 +98,13 @@ export function mountEnquiryForm(host, { type = TYPES[0], message = '' } = {}) {
       return;
     }
     error.hidden = true;
-    const data = { ...Object.fromEntries(new FormData(form)), event_type: selected };
+    const data = { ...Object.fromEntries(new FormData(form)), event_type: selected, page: location.href };
 
     if (site.formEndpoint) {
       submit.disabled = true;
       submit.textContent = 'Sending…';
       let ok = false;
-      try {
-        const res = await fetch(site.formEndpoint, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data) });
-        ok = res.ok;
-      } catch { ok = false; }
+      try { ok = await sendEnquiry(site.formEndpoint, data); } catch { ok = false; }
       submit.disabled = false;
       submit.innerHTML = `Send enquiry ${arrow}`;
       if (!ok) {

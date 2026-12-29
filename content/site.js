@@ -18,9 +18,9 @@ export const site = {
     serviceArea: 'Events across India and abroad',
   },
 
-  // Paste a Formspree / Web3Forms / Getform endpoint here to receive enquiries by email.
-  // While it is empty the form runs in preview mode and sends nothing.
-  formEndpoint: '',
+  // Where the enquiry form sends to. Paste your Google Apps Script web app URL (ends in /exec) —
+  // see integrations/google-apps-script/SETUP.md. While it is empty the form runs in preview mode and sends nothing.
+  formEndpoint: 'https://script.google.com/macros/s/AKfycbyN0DRpu_xOQiMGI8bQ7STFQqXlLGD799USTtyrd7Trfo7Me298Cnyy3sqnUJnAoyY2Qw/exec',
 
   // Add full profile URLs to show social icons in the footer. Empty ones are hidden.
   social: {

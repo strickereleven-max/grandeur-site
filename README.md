@@ -23,6 +23,8 @@ Links into the contact page can pre-fill the form: `contact.html#weddings` selec
 
 ```
 ├── index.html, events.html, category.html, event.html, services.html, about.html, contact.html, 404.html
+├── integrations/
+│   └── google-apps-script/   Code.gs + SETUP.md: enquiries → Google Sheet + email
 ├── content/                  ← edit these to change what the site says
 │   ├── site.js               company name, phone, email, WhatsApp, form endpoint, social links, promises, process
 │   ├── categories.js         the six event categories and their highlights
@@ -55,8 +57,9 @@ Links into the contact page can pre-fill the form: `contact.html#weddings` selec
 **Update contact details** — edit `content/site.js`. Set `showPlaceholderNotice: false` once they are real.
 Add a WhatsApp number (country code, no `+`, e.g. `919812345678`) to show the WhatsApp button everywhere.
 
-**Receive enquiries by email** — create a free form at formspree.io (or Web3Forms / Getform) and paste its
-endpoint into `formEndpoint` in `content/site.js`.
+**Receive enquiries** — follow `integrations/google-apps-script/SETUP.md` (about 10 minutes, free). Each enquiry is
+saved to a Google Sheet and emailed to you; paste the web app URL into `formEndpoint` in `content/site.js`.
+Change who receives the emails any time in the Sheet's Settings tab.
 
 **Add an event** — open the category's file in `content/events/` and copy an existing entry. Give it a new,
 unique `id` (lowercase, hyphens). It appears on the home count, the category page, the events page and gets its
