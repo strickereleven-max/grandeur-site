@@ -6,7 +6,6 @@
 import { getCategory } from '../../../content/categories.js';
 import { site } from '../../../content/site.js';
 import { getEvent, eventsIn, events } from '../../../content/events/index.js';
-import { emblem } from '../components/art.js';
 import { eventCard } from '../components/cards.js';
 import { galleryHTML, bindGallery, filmsHTML, bindFilms } from '../components/media.js';
 import { icon, arrow } from '../components/icons.js';
@@ -46,7 +45,7 @@ function render() {
         <h1 class="h1">${esc(event.name)}</h1>
         <p class="lead">${esc(event.short)}</p>
       </div>
-      ${emblem(event.icon, { accent: plum ? '#f0a3b6' : '#e9a53b' })}
+      <figure class="hero-cover" style="--accent:${cat.tint[1]}"><img src="${esc(event.cover)}" alt="Illustration: ${esc(event.name)}" width="800" height="600"></figure>
     </div>
   </div>
 </section>

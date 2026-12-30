@@ -16,11 +16,14 @@ export function categoryCard(category, count) {
 export function eventCard(event, { showCategory = true } = {}) {
   const cat = getCategory(event.category);
   const [bg, ink] = cat?.tint || ['#10393f', '#f6c46e'];
-  return `<a class="event-card" href="event.html#${event.id}" style="--accent:${ink}">
-  <span class="top"><span class="ic" style="background:${bg}">${icon(event.icon, { size: 24, color: ink })}</span>${showCategory && cat ? `<span class="cat">${esc(cat.name)}</span>` : ''}</span>
-  <h3>${esc(event.name)}</h3>
-  <p>${esc(event.short)}</p>
-  <span class="more">View details ${arrow}</span>
+  return `<a class="event-card has-cover" href="event.html#${event.id}" style="--accent:${ink}">
+  <span class="cover"><img src="${esc(event.cover)}" alt="" loading="lazy" width="800" height="600"></span>
+  <span class="body">
+    <span class="top"><span class="ic" style="background:${bg}">${icon(event.icon, { size: 22, color: ink })}</span>${showCategory && cat ? `<span class="cat">${esc(cat.name)}</span>` : ''}</span>
+    <h3>${esc(event.name)}</h3>
+    <p>${esc(event.short)}</p>
+    <span class="more">View details ${arrow}</span>
+  </span>
 </a>`;
 }
 

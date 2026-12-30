@@ -5,6 +5,7 @@
 export const events = [
   {
     id: 'political-gatherings',
+    cover: 'assets/img/events/political-gatherings/cover.jpg',
     icon: 'megaphone',
     name: 'Political events & gatherings',
     short: 'Rallies, public meetings and conventions.',
@@ -17,6 +18,7 @@ export const events = [
   },
   {
     id: 'government-events',
+    cover: 'assets/img/events/government-events/cover.jpg',
     icon: 'gov',
     name: 'Government events',
     short: 'State functions, inaugurations and summits.',

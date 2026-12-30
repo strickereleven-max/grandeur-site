@@ -9,6 +9,8 @@
  *  description  the opening paragraph on the event page
  *  details      optional: more paragraphs, as a list of strings
  *  includes     the "What we handle" list
+ *  cover        optional: artwork for the card and page top. Defaults to assets/img/covers/<id>.svg.
+ *               To use a real photo instead: cover: 'assets/img/events/<id>/cover.jpg'
  *  images       optional photos: { src: 'assets/img/events/<id>/1.jpg', alt: 'Describe the photo' }
  *  videos       optional films:
  *                 { type: 'youtube', id: 'VIDEO_ID', title: 'Sangeet highlights' }
@@ -19,6 +21,7 @@
 export const events = [
   {
     id: 'weddings-receptions',
+    cover: 'assets/img/events/weddings-receptions/cover.jpg',
     icon: 'ring',
     name: 'Weddings & receptions',
     short: 'The big day, planned to perfection.',
@@ -31,6 +34,7 @@ export const events = [
   },
   {
     id: 'pre-wedding-celebrations',
+    cover: 'assets/img/events/pre-wedding-celebrations/cover.jpg',
     icon: 'music',
     name: 'Pre-wedding celebrations',
     short: 'Music nights, welcome dinners and more.',
@@ -43,6 +47,7 @@ export const events = [
   },
   {
     id: 'destination-weddings',
+    cover: 'assets/img/events/destination-weddings/cover.jpg',
     icon: 'plane',
     name: 'Destination weddings',
     short: 'Udaipur, Jaipur, Goa, Bali or Dubai, end to end.',
@@ -55,6 +60,7 @@ export const events = [
   },
   {
     id: 'engagements-anniversaries',
+    cover: 'assets/img/events/engagements-anniversaries/cover.jpg',
     icon: 'heart',
     name: 'Engagements & anniversaries',
     short: 'Intimate dinners to ring ceremonies for hundreds.',

@@ -5,6 +5,7 @@
 export const events = [
   {
     id: 'concerts-festivals',
+    cover: 'assets/img/events/concerts-festivals/cover.jpg',
     icon: 'music',
     name: 'Concerts & music festivals',
     short: 'Stages, sound and crowds handled safely.',
@@ -17,6 +18,7 @@ export const events = [
   },
   {
     id: 'fashion-shows',
+    cover: 'assets/img/events/fashion-shows/cover.jpg',
     icon: 'hanger',
     name: 'Fashion shows',
     short: 'Runways built around the collection.',
@@ -29,6 +31,7 @@ export const events = [
   },
   {
     id: 'college-fests',
+    cover: 'assets/img/events/college-fests/cover.jpg',
     icon: 'star',
     name: 'College fests',
     short: 'Multi-day fests with headliners.',
@@ -41,6 +44,7 @@ export const events = [
   },
   {
     id: 'charity-galas',
+    cover: 'assets/img/events/charity-galas/cover.jpg',
     icon: 'give',
     name: 'Charity galas & fundraisers',
     short: 'Evenings that raise more.',

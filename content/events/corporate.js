@@ -5,6 +5,7 @@
 export const events = [
   {
     id: 'conferences-summits',
+    cover: 'assets/img/events/conferences-summits/cover.jpg',
     icon: 'mic',
     name: 'Conferences & summits',
     short: 'Multi-track agendas, speakers and registrations.',
@@ -17,6 +18,7 @@ export const events = [
   },
   {
     id: 'product-launches',
+    cover: 'assets/img/events/product-launches/cover.jpg',
     icon: 'rocket',
     name: 'Product launches',
     short: 'A reveal moment your audience remembers.',
@@ -29,6 +31,7 @@ export const events = [
   },
   {
     id: 'award-nights-galas',
+    cover: 'assets/img/events/award-nights-galas/cover.jpg',
     icon: 'trophy',
     name: 'Award nights & galas',
     short: 'Red carpets, hosts and flawless show flow.',
@@ -41,6 +44,7 @@ export const events = [
   },
   {
     id: 'offsites-retreats',
+    cover: 'assets/img/events/offsites-retreats/cover.jpg',
     icon: 'tent',
     name: 'Offsites & team retreats',
     short: 'Workshops by day, bonfires by night.',
@@ -53,6 +57,7 @@ export const events = [
   },
   {
     id: 'exhibitions-trade-shows',
+    cover: 'assets/img/events/exhibitions-trade-shows/cover.jpg',
     icon: 'expo',
     name: 'Exhibitions & trade shows',
     short: 'Stalls, pavilions and footfall that converts.',

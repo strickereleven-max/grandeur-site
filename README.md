@@ -66,6 +66,9 @@ Change who receives the emails any time in the Sheet's Settings tab.
 unique `id` (lowercase, hyphens). It appears on the home count, the category page, the events page and gets its
 own page at `event.html#<id>` automatically.
 
+**Event artwork** — every event has an original illustration in `assets/img/covers/<event-id>.svg`, shown on its card
+and at the top of its page. To use a real photo instead, add `cover: 'assets/img/events/<event-id>/cover.jpg'` to the event.
+
 **Add photos to an event** — put the files in `assets/img/events/<event-id>/` and list them:
 
 ```js

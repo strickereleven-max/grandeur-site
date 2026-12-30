@@ -5,6 +5,7 @@
 export const events = [
   {
     id: 'tournaments-live-streaming',
+    cover: 'assets/img/events/tournaments-live-streaming/cover.jpg',
     icon: 'cam',
     name: 'Tournaments with live streaming',
     short: 'Cricket, football and corporate leagues, broadcast live.',
@@ -17,6 +18,7 @@ export const events = [
   },
   {
     id: 'marathons-cycling',
+    cover: 'assets/img/events/marathons-cycling/cover.jpg',
     icon: 'run',
     name: 'Marathons & cycling races',
     short: 'Routes, timing and finish-line energy.',

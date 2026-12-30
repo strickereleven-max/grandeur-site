@@ -5,6 +5,7 @@
 export const events = [
   {
     id: 'birthdays-milestones',
+    cover: 'assets/img/events/birthdays-milestones/cover.jpg',
     icon: 'cake',
     name: 'Birthdays & milestone parties',
     short: 'First birthdays to fiftieth surprises.',
@@ -17,6 +18,7 @@ export const events = [
   },
   {
     id: 'baby-showers-naming',
+    cover: 'assets/img/events/baby-showers-naming/cover.jpg',
     icon: 'rattle',
     name: 'Baby showers & naming ceremonies',
     short: 'Gentle, beautiful family gatherings.',
@@ -29,6 +31,7 @@ export const events = [
   },
   {
     id: 'festive-new-year',
+    cover: 'assets/img/events/festive-new-year/cover.jpg',
     icon: 'lamp',
     name: 'Festive & New Year parties',
     short: 'Seasonal celebrations that sparkle.',

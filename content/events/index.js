@@ -24,7 +24,15 @@ const byCategory = {
 };
 
 export const events = categories.flatMap((c) =>
-  (byCategory[c.id] || []).map((e) => ({ images: [], videos: [], details: [], ...e, category: c.id }))
+  (byCategory[c.id] || []).map((e) => ({
+    images: [],
+    videos: [],
+    details: [],
+    ...e,
+    category: c.id,
+    // Card and page artwork: assets/img/covers/<id>.svg unless the event sets its own `cover` (e.g. a real photo).
+    cover: e.cover || `assets/img/covers/${e.id}.svg`,
+  }))
 );
 
 export const getEvent = (id) => events.find((e) => e.id === id);
