@@ -77,7 +77,7 @@ export const events = [
  */
 export const showreel = [
   {
-    tab: 'Keynote summit', kicker: 'Conference', art: 'keynote', video: '',
+    tab: 'Keynote summit', kicker: 'Conference', art: 'keynote', video: 'assets/video/keynote.mp4',
     title: 'A two-day leadership summit for 1,200 delegates',
     text: 'Main stage with a 40-foot LED wall, three breakout halls, registration with QR badges and a hybrid stream for remote teams.',
     points: ['Stage design & show-calling', 'Speaker green rooms & rehearsals', 'Simultaneous translation', 'Hybrid streaming with live Q&A'],
@@ -85,7 +85,7 @@ export const showreel = [
     event: 'conferences-summits',
   },
   {
-    tab: 'Product launch', kicker: 'Launch', art: 'launch', video: '',
+    tab: 'Product launch', kicker: 'Launch', art: 'launch', video: 'assets/video/launch.mp4',
     title: 'A reveal moment, choreographed to the second',
     text: 'A curtain drop, light ring and soundtrack timed to unveil the product on a rotating platform, streamed to press and customers.',
     points: ['Concept & storyboard', 'Turntable & kinetic reveal', 'Press zone & media wall', 'Live stream to every platform'],
@@ -93,7 +93,7 @@ export const showreel = [
     event: 'product-launches',
   },
   {
-    tab: 'Awards gala', kicker: 'Gala', art: 'gala', video: '',
+    tab: 'Awards gala', kicker: 'Gala', art: 'gala', video: 'assets/video/gala.mp4',
     title: 'An awards night that runs like broadcast television',
     text: 'Red carpet, hosts, nominee films, trophy runners and a seated dinner, all cued from one control desk.',
     points: ['Scripting & hosts', 'Nominee videos', 'Trophy logistics', 'Dinner & entertainment'],
@@ -101,7 +101,7 @@ export const showreel = [
     event: 'award-nights-galas',
   },
   {
-    tab: 'Leadership offsite', kicker: 'Offsite', art: 'offsite', video: '',
+    tab: 'Leadership offsite', kicker: 'Offsite', art: 'offsite', video: 'assets/video/offsite.mp4',
     title: 'Strategy by day, stories by the fire',
     text: 'Riverside resort, facilitated workshops, adventure activities and a bonfire dinner under the stars for the leadership team.',
     points: ['Resort & travel', 'Facilitation spaces', 'Team activities', 'Evening experiences'],
